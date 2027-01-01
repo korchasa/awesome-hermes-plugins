@@ -16,7 +16,7 @@ every project has a page of its own, the weekly issues are archived, and
 Table of Contents:
 - [Tools & Automation](#tools-&-automation) (85)
 - [Commands & Workflows](#commands-&-workflows) (20)
-- [Hooks & Observability](#hooks-&-observability) (33)
+- [Hooks & Observability](#hooks-&-observability) (32)
 - [Messaging Platforms](#messaging-platforms) (31)
 - [Model Providers](#model-providers) (17)
 - [Memory Providers](#memory-providers) (47)
@@ -168,7 +168,6 @@ Table of Contents:
 - [rarf/hermes-quota-plugin](https://github.com/rarf/hermes-quota-plugin) (115 Python) - A Hermes Desktop plugin showing live model-provider quota as a status-bar chip and sidebar pane, fed by a local cache that a Python backend refreshes across eight providers.
 - [rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) (6983 JavaScript) - Clawd on Desk is a pixel desktop pet that reacts to your AI coding agent's activity in real time, offering visual feedback for various states and supporting numerous AI agents including Hermes.
 - [sesantanajr/hermes-atlas-evolution](https://github.com/sesantanajr/hermes-atlas-evolution) (35 Python) - A dependency-free Hermes Agent plugin that observes every local profile for recurring tool errors, scores daily self-improvement, detects drift after updates, and applies only safe, reversible fixes.
-- [the-spirit-realm/hermes-bot-hq](https://github.com/the-spirit-realm/hermes-bot-hq) (26 JavaScript) - Hermes Agent plugin that gives each bot its own visual dashboard of status, metrics and routines, with clickable actions, instead of a chat-only interface.
 - [tommulkins/hermes-plugin-session-analyzer](https://github.com/tommulkins/hermes-plugin-session-analyzer) (19 JavaScript) - Adds a per-session analytics dashboard to Hermes Desktop — tool calls, token/cache spend, failures, subagent lineage — plus a one-click "Ask AI" button to diagnose a session.
 - [waifuai/waifu-sprites](https://github.com/waifuai/waifu-sprites) (24 Python) - A Hermes Agent dashboard plugin that provides a video-based AI companion, dynamically reacting to agent states and emotions with corresponding animated sprites.
 - [WolfMark-Ltd/spendsense](https://github.com/WolfMark-Ltd/spendsense) (82 Python) - Local-first Hermes Agent plugin that records model usage as it happens, prices it against published rates, and tracks subscription plans and allowances against actual spend inside Hermes Desktop.
